@@ -103,7 +103,10 @@
 		{/if}
 	</EmptyState>
 {:else if data}
-	<ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" aria-label="Boards">
+	<ul
+		class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-[repeat(auto-fill,minmax(22rem,1fr))]"
+		aria-label="Boards"
+	>
 		{#each data.items as board (board.id)}
 			<li>
 				<a

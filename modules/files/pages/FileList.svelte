@@ -724,7 +724,7 @@
 				{#if view === 'grid'}
 					{#if loading && items.length === 0}
 						<div
-							class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6"
+							class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 2xl:grid-cols-[repeat(auto-fill,minmax(11rem,1fr))]"
 							aria-busy="true"
 							aria-label="Lade Dateien"
 						>
@@ -750,7 +750,7 @@
 							aria-multiselectable="true"
 							aria-label="Dateien und Ordner"
 							aria-busy={loading}
-							class="grid grid-cols-2 gap-3 transition-opacity select-none sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6"
+							class="grid grid-cols-2 gap-3 transition-opacity select-none sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 2xl:grid-cols-[repeat(auto-fill,minmax(11rem,1fr))]"
 							class:opacity-60={loading}
 						>
 							{#each items as node (node.id)}
